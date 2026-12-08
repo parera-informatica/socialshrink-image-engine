@@ -1,0 +1,31 @@
+{
+  "name": "socialshrink-image-engine",
+  "version": "0.1.0",
+  "description": "Browser image compression with MozJPEG, palette PNG, WebP and AVIF",
+  "license": "MIT",
+  "homepage": "https://socialshrink.app",
+  "repository": "github:parera-informatica/socialshrink-image-engine",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": ["src", "LICENSE", "README.md"],
+  "scripts": {
+    "check": "tsc --noEmit",
+    "example": "vite example",
+    "build:example": "vite build example"
+  },
+  "dependencies": {
+    "@jsquash/avif": "^2.1.1",
+    "@jsquash/jpeg": "^1.6.0",
+    "@jsquash/oxipng": "^2.3.0",
+    "@jsquash/webp": "^1.5.0",
+    "pako": "^1.0.11",
+    "upng-js": "^2.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14"
+  }
+}
